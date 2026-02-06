@@ -1,0 +1,7 @@
+{
+  "name": "SERVER 1 APP PHOTOBOOTH V4.2",
+  "description": "perbaikan keseluruhan",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
